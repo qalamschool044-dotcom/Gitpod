@@ -420,10 +420,39 @@ body {
     text-decoration: none;
     font-size: 10px;
 }
+.mm37 p{
+     background-color: #151515;
+     color: #FFFFFF;
+     align-items: end;
+     
+     padding: 5px 10px;
+     border-radius: 20px;
+}
+.mm38 p{
+    align-items: center;
+    margin-top: 10px;
 
+}
+.ll{
+    margin-left: 70px;
+}
+.kk{
+    margin-left: 145px;
+}
 
+.aa{
+    margin-left: 170px;
+}
+.pp{
+    margin-left: 160px;
+}
+.hh{
+    margin-left: 160px;
+}
 
-
+.ff{
+    margin-left: 150px;
+}
 
 
 
